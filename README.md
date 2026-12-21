@@ -35,9 +35,12 @@ This project explores e-commerce sales data using Python, data analytics, and ma
 A Random Forest Regression model was developed to forecast monthly sales using historical sales information and engineered time-based features.
 
 ## Dashboard
+## Dashboard Preview
+
+![Sales Forecasting Dashboard](images/dashboard.png)
 
 A Flask web application was developed to display historical sales performance and generate future sales forecasts.
 
 ## Author
 
-Geological Engineering student | Aspiring Data Analyst and Machine Learning Practitioner
+Takondwa Nkhoma | Aspiring Data Analyst and Machine Learning Practitioner
